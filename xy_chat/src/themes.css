@@ -1,0 +1,64 @@
+
+:root {
+  --color-primary: #0e7490;    
+  --color-secondary: #164e63;   
+  --color-accent: #38bdf8;     
+  --color-bg: #0f172a;          
+  --color-surface: #1e293b;    
+  --color-text: #f1f5f9;        
+  --color-muted: #94a3b8;       
+}
+
+.modern-dark-purple-theme {
+  --color-primary: #6d28d9;     
+  --color-secondary: #4c1d95;   
+  --color-accent: #8b5cf6;      
+  --color-bg: #141022;          
+  --color-surface: #1f1833;     
+  --color-text: #ede9fe;       
+  --color-muted: #a78bfa;       
+}
+
+
+.modern-dark-teal-theme {
+  --color-primary: #0f766e;     
+  --color-secondary: #0a4a47;   
+  --color-accent: #14b8a6;      
+  --color-bg: #0d1b1b;          
+  --color-surface: #162c2c;    
+  --color-text: #e0f2f1;        
+  --color-muted: #5eead4;       
+}
+
+
+.modern-dark-red-theme {
+  --color-primary: #991b1b;    
+  --color-secondary: #5f0f0f;   
+  --color-accent: #dc2626;      
+  --color-bg: #1a0a0a;          
+  --color-surface: #2a1515;    
+  --color-text: #fee2e2;        
+  --color-muted: #f87171;       
+}
+
+
+.modern-dark-green-theme {
+  --color-primary: #166534;     
+  --color-secondary: #0b3d20;   
+  --color-accent: #22c55e;      
+  --color-bg: #0c1a11;         
+  --color-surface: #132819;    
+  --color-text: #dcfce7;       
+  --color-muted: #4ade80;       
+}
+
+
+.modern-dark-orange-theme {
+  --color-primary: #c2410c;     
+  --color-secondary: #7c2d12;   
+  --color-accent: #ea580c;     
+  --color-bg: #1a0f09;          
+  --color-surface: #2b1a12;     
+  --color-text: #fff7ed;        
+  --color-muted: #fbbf24;       
+}

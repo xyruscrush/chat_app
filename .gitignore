@@ -1,0 +1,6 @@
+server/node_modules
+xy_chat/node_modules
+server/.env
+xy_chat/.env
+.vscdode/
+.idea/
